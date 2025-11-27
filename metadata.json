@@ -1,0 +1,5 @@
+{
+  "name": "D&D 5e GM Supremo",
+  "description": "An immersive AI-powered Dungeon Master interface that manages 5e rules, character state, and narrative generation using the Gemini API.",
+  "requestFramePermissions": []
+}
